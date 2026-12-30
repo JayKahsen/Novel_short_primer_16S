@@ -132,3 +132,7 @@ Novel_short_primer_16S/
 5. Run the figure scripts as needed
 
 The generated matrix outputs are already present in the repository, so rerunning the preprocessing scripts is only necessary if you want to rebuild them.
+
+## Publication audit and batch execution
+
+Run `Rscript run_figures.R` to render all retained analysis figure scripts with progress and per-script logs. Uses the supplied processed tables; raw sequencing reconstruction is optional. See [PUBLICATION_VALIDATION.md](PUBLICATION_VALIDATION.md) for verified results and remaining gaps. Fresh figures and the formatted audit workbook are in `output_plot/`; reusable analysis objects are in `output_data/`.

@@ -1,8 +1,15 @@
+rm(list = ls())
+
 ###############################################################################
 message("1 # SETUP")
 ###############################################################################
 
 get_script_dir <- function() {
+  source_files <- vapply(sys.frames(), function(frame) {
+    if (is.null(frame$ofile)) "" else as.character(frame$ofile)[1]
+  }, character(1))
+  source_files <- source_files[nzchar(source_files)]
+  if (length(source_files)) return(dirname(normalizePath(tail(source_files, 1))))
   cmd_args <- commandArgs(trailingOnly = FALSE)
   file_arg <- grep("^--file=", cmd_args, value = TRUE)
   if (length(file_arg) > 0) {

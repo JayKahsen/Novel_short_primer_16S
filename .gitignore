@@ -49,3 +49,14 @@ po/*~
 rsconnect/
 
 local_history/
+
+# Publication audit evidence and generated analysis
+validation/
+output_data/
+Rplots.pdf
+output_plot/*
+!output_plot/**/
+!output_plot/**/*.png
+!output_plot/**/*.svg
+!output_plot/**/*.pdf
+!output_plot/**/*.xlsx
