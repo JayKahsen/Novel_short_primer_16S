@@ -428,6 +428,7 @@ for (r in starting_r:ending_r){ # main loop for different data sets
     st_plot=gPlot(st_plot)
     mN_plot=gPlot(mN_plot)
     combined_plot=grid.arrange(st_plot,mN_plot,nrow=1,widths=c(1.2,1))
+    saveRDS(combined_plot, file.path(output_data, paste0(taxa_levs, '_', primer_set, set_name, '.rds')))
     
     plot_height=48
     if(taxa_levs=='Phylum'){

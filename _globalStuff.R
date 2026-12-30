@@ -29,6 +29,8 @@ shared orders, palettes, and common plotting helpers used by the analysis script
 
 
 set.seed(20240725)
+publication_composite <- list(width = 25, height = 18, units = "in",
+                              widths = c(16, 9), label_size = 32)
 options(scipen = 999)
 options(repos = c(CRAN = "https://cloud.r-project.org"))
 .libPaths(unique(c("C:/_Repositories/R_libs", .libPaths())))

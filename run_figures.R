@@ -13,7 +13,8 @@ scripts <- c(
   "Figure_2_5_alpha_diversity_stats.R",
   "Figure_3_Correlation.R",
   "Figure_4A_4B_6A_6B_abundance.R",
-  "Figure_4C_6C_ordination.R"
+  "Figure_4C_6C_ordination.R",
+  "Figure_4_6_S4_composites.R"
 )
 log_dir <- file.path(project_dir, "validation", "run_logs")
 dir.create(log_dir, recursive = TRUE, showWarnings = FALSE)

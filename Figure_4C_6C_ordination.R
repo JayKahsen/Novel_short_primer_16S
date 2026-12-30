@@ -380,12 +380,14 @@ for (r in starting_r:ending_r){ # main loop for different data sets
   plot_width=9
   plot_height=18
   type_plots=grid.arrange(plot_list[['Skin']],plot_list[['Soil']],ncol=1,heights = c(1.05, 1))
+  saveRDS(type_plots, file.path(output_data, paste0(primer_set, '_SS.rds')))
   
   if(primer_set=='Pool'){
     ggsave(paste0(output_plot,p_title,'.png'),type_plots,width=plot_width,height=plot_height)
   }else{
     ggsave(paste0(output_plot,p_title,'.png'),type_plots,width=plot_width,height=plot_height)
     type_plots=grid.arrange(plot_list[['Feces']],plot_list[['Wastewater']],ncol=1,heights = c(1.05, 1)) 
+    saveRDS(type_plots, file.path(output_data, paste0(primer_set, '_FW.rds')))
     ggsave(paste0(output_plot,p_title,'supplemental.png'),type_plots,width=plot_width,height=plot_height)
   }
   

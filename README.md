@@ -135,4 +135,6 @@ The generated matrix outputs are already present in the repository, so rerunning
 
 ## Publication audit and batch execution
 
+`Figure_4_6_S4_composites.R` assembles the abundance and ordination plot objects into Figures 4, 6, and S4. Run the two component scripts first, or use the batch runner. Composite PNG/PDF files are saved directly in `output_plot/`, and reloadable objects in `output_data/publication_composites/`. Export size is 25 x 18 inches; layout settings live in `_globalStuff.R`. Assembly preserves computed statistical annotations.
+
 Run `Rscript run_figures.R` to render all retained analysis figure scripts with progress and per-script logs. Uses the supplied processed tables; raw sequencing reconstruction is optional. See [PUBLICATION_VALIDATION.md](PUBLICATION_VALIDATION.md) for verified results and remaining gaps. Fresh figures and the formatted audit workbook are in `output_plot/`; reusable analysis objects are in `output_data/`.
